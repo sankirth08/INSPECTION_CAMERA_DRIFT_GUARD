@@ -16,3 +16,5 @@ artifacts/*.onnx
 
 \!!vnUdV_qhlogs.txt
 \!qhlogs.doc
+
+data/drift/
